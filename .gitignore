@@ -46,6 +46,7 @@ backend/temp/*
 *.ipynb
 
 # Model and Training Data
+*.pth
 *.h5
 *.pb
 *.onnx

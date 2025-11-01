@@ -6,6 +6,8 @@ AI-powered brain tumor detection platform with a React frontend and Python FastA
 
 This project is a complete medical imaging diagnostic platform that uses deep learning to detect and classify brain tumors from MRI scans. The system includes user authentication, report generation, and AI-powered analysis.
 
+**Note**: The trained model file with 98.9% accuracy is available for download from this Google Drive link: [Download Model File](https://drive.google.com/file/d/1dkBHFHABk9Xm79ZJIHR5ONZLtA05W1tl/view?usp=sharing). Please download this file and place it in the `backend/` directory before running the application.
+
 ## Features
 
 - Role-based access (Lab Technicians and Doctors)
