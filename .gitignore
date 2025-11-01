@@ -96,4 +96,4 @@ test_result.md
 .env.local
 .env.development.local
 .env.test.local
-.env.production.local
+.env.production.localbackend/best_brain_tumor_model.pth
